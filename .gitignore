@@ -1,0 +1,30 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# Downloads directory
+downloads/
+downloads/*
+!downloads/.gitkeep
+
+# IDEs
+.vscode/
+.idea/
+
+# Testing
+.pytest_cache/
+
+# Design docs (not for version control)
+DESIGN_DOC.md
+*.docx
+build_word_doc.py
