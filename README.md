@@ -83,14 +83,7 @@ The agent automatically discovers zoning maps for **Princeton, TX**, extracts th
 
 ---
 
-## 🐳 Explanation of Docker & How to Use It
-
-### What is Docker?
-Think of **Docker** as a tool that packages an application along with everything it needs to run (Python, dependencies, system libraries, configuration) into a isolated "container". 
-- **No environment conflicts**: You don't have to worry about Python versions or missing packages on different machines.
-- **Works everywhere**: A container that runs on your computer will run identically on any server or cloud platform.
-
-### How to Run with Docker (Single Command)
+## 🐳 How to Run with Docker (Single Command)
 
 If you have **Docker Desktop** installed on your computer, you can build and start the entire service with one command:
 
